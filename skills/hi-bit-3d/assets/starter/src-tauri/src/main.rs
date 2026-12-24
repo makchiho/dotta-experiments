@@ -14,7 +14,7 @@ fn live_folder() -> Option<PathBuf> {
         .skip(1)
         .take(5)
         .flat_map(|dir| [dir.join("LIVE/dist"), dir.join("dist")])
-        .find(|dir| dir.join("pixel-weapons-project.json").is_file())
+        .find(|dir| dir.join("hi-bit-3d-project.json").is_file())
 }
 
 struct Files<R: Runtime> {
@@ -62,7 +62,7 @@ fn main() {
         .setup(move |app| {
             // a fresh build writes a new stamp last; the open window then reloads by itself
             if let (Some(dir), Some(window)) = (live, app.get_webview_window("main")) {
-                let stamp = dir.join("pixel-weapons-project.json");
+                let stamp = dir.join("hi-bit-3d-project.json");
                 thread::spawn(move || {
                     let mut seen = fs::read(&stamp).ok();
                     loop {
@@ -78,5 +78,5 @@ fn main() {
             Ok(())
         })
         .run(context)
-        .expect("Pixel Weapons could not start");
+        .expect("Hi-Bit 3D could not start");
 }

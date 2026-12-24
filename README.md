@@ -1,33 +1,39 @@
-# Pixel Weapons
+# Hi-Bit 3D
 
-A Claude Code skill that builds 3D objects drawn as crisp pixel art. Say what you want, and Claude builds it as a real 3D model, looks at it from every side and fixes what is wrong.
+A Claude Code skill for hi-bit style: real 3D objects drawn as crisp, detailed pixel art. Say what you want, and Claude builds it as a real 3D model, looks at it from every side and fixes what is wrong.
 
 It comes with three finished ones to play with and to start from.
 
 **Katana**: cherry blossoms, light that runs along the steel, three looks (pixel, blocks, cel shaded)
 
-![A pixel art katana turning, petals flying off it](https://raw.githubusercontent.com/aimrdy/pixel-weapons/media/katana.webp)
+![A pixel art katana turning, petals flying off it](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/katana.webp)
 
 **Pistol**: sight, laser, lamp, silencer, five colour themes, and it comes apart into 80 pieces
 
-![A pixel art pistol that comes apart and goes together again](https://raw.githubusercontent.com/aimrdy/pixel-weapons/media/pistol.webp)
+![A pixel art pistol that comes apart and goes together again](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/pistol.webp)
 
 **F-35**: in flight with two wingmen, missiles, flares, enemies, onboard cameras and pilots who talk
 
-![Three pixel art jets in a fight over a coast by night](https://raw.githubusercontent.com/aimrdy/pixel-weapons/media/f35.webp)
+![Three pixel art jets in a fight over a coast by night](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/f35.webp)
 
 Drag to turn, scroll to zoom. The pixels stay sharp at every size and in every movement. It runs in the browser with WebGPU and Three.js.
 
 ## Install
 
-In Claude Code:
+The easy way: give Claude Code (or another agent) this link and say "install this skill".
 
 ```
-/plugin marketplace add aimrdy/pixel-weapons
-/plugin install pixel-weapons@pixel-weapons
+https://github.com/aimrdy/hi-bit-3d
 ```
 
-Or copy the folder `skills/pixel-weapons` into `~/.claude/skills/`. Other agents can use it too: give them that folder and tell them to read `SKILL.md`.
+By hand: copy the folder `skills/hi-bit-3d` into `~/.claude/skills/`.
+
+As a plugin, typed into Claude Code:
+
+```
+/plugin marketplace add aimrdy/hi-bit-3d
+/plugin install hi-bit-3d@hi-bit-3d
+```
 
 ## Use
 
@@ -42,8 +48,8 @@ The first time, Claude sets up a project with all three. The menu in the upper l
 Want to look first, without an agent? Clone this repository, then:
 
 ```
-node skills/pixel-weapons/scripts/new-project.mjs my-weapons "My Weapons"
-cd my-weapons
+node skills/hi-bit-3d/scripts/new-project.mjs my-project "My Project"
+cd my-project
 npm install
 npm run dev
 ```

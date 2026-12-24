@@ -1,9 +1,9 @@
 ---
-name: pixel-weapons
-description: Builds, changes and checks single 3D objects drawn as crisp pixel art for the browser (WebGPU + Three.js + TSL), above all weapons and machines - swords, axes, bows, staffs, guns, jets - that float before a dark wall, are turned by hand and reward a close look, with accelerating shimmer, soft light shafts, particles, attachments, sounds, a second look in low poly blocks, and an optional desktop exe. Comes with three finished ones to start from - a katana, a pistol that can be taken apart, and an F-35 in flight with wingmen, missiles and pilots on the radio. Use it whenever the user wants a pixel art weapon, vehicle or object in 3D ("make me an ice sword", "a pixel art axe", "a revolver like that pistol", "a helicopter like the jet"), wants to change one of these, says one of them looks blurry, low FPS or jumpy, wants an exe of one, or works in a folder with src/flat, even when the skill is not named.
+name: hi-bit-3d
+description: Builds, changes and checks single 3D objects in hi-bit style, real 3D drawn as crisp, detailed pixel art, for the browser (WebGPU + Three.js + TSL), above all weapons and machines - swords, axes, bows, staffs, guns, jets - that float before a dark wall, are turned by hand and reward a close look, with accelerating shimmer, soft light shafts, particles, attachments, sounds, a second look in low poly blocks, and an optional desktop exe. Comes with three finished ones to start from - a katana, a pistol that can be taken apart, and an F-35 in flight with wingmen, missiles and pilots on the radio. Use it whenever the user wants a pixel art weapon, vehicle or object in 3D ("make me an ice sword", "a pixel art axe", "a revolver like that pistol", "a helicopter like the jet"), wants to change one of these, says one of them looks blurry, low FPS or jumpy, wants an exe of one, or works in a folder with src/flat, even when the skill is not named.
 ---
 
-# Pixel weapons
+# Hi-Bit 3D
 
 One object, built as a real 3D model from many true parts, drawn as clean pixel art. Three finished ones come along:
 

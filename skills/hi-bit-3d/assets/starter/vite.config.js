@@ -2,7 +2,7 @@ import { build, defineConfig } from 'vite';
 import { writeFileSync } from 'node:fs';
 
 // Written after everything else: tells an open desktop app that a complete new build is there.
-const stamp = { name: 'stamp', apply: 'build', closeBundle: () => writeFileSync('dist/pixel-weapons-project.json', JSON.stringify({ built: Date.now() })) };
+const stamp = { name: 'stamp', apply: 'build', closeBundle: () => writeFileSync('dist/hi-bit-3d-project.json', JSON.stringify({ built: Date.now() })) };
 
 // While the dev server runs, every saved change is also built into dist, and an open desktop app reloads by itself.
 const live = {
