@@ -1,0 +1,22 @@
+{
+  "name": "pixel-weapons",
+  "description": "Build 3D objects drawn as crisp pixel art for the browser with Claude: a katana, a pistol that comes apart, an F-35 in flight, or your own. Made with WebGPU and Three.js.",
+  "version": "1.0.0",
+  "author": {
+    "name": "aimrdy",
+    "url": "https://github.com/aimrdy"
+  },
+  "homepage": "https://github.com/aimrdy/pixel-weapons",
+  "repository": "https://github.com/aimrdy/pixel-weapons",
+  "license": "MIT",
+  "keywords": [
+    "threejs",
+    "webgpu",
+    "pixel-art",
+    "3d",
+    "katana",
+    "pistol",
+    "f-35",
+    "tsl"
+  ]
+}

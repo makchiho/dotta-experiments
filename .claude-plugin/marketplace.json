@@ -1,0 +1,14 @@
+{
+  "name": "pixel-weapons",
+  "owner": {
+    "name": "aimrdy"
+  },
+  "description": "The Pixel Weapons skill by aimrdy",
+  "plugins": [
+    {
+      "name": "pixel-weapons",
+      "source": "./",
+      "description": "Build 3D objects drawn as crisp pixel art for the browser with Claude: a katana, a pistol that comes apart, an F-35 in flight, or your own. Made with WebGPU and Three.js."
+    }
+  ]
+}
