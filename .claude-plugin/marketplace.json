@@ -1,12 +1,12 @@
 {
-  "name": "hi-bit-3d",
+  "name": "dotta-experiments",
   "owner": {
     "name": "aimrdy"
   },
-  "description": "The Hi-Bit 3D skill by aimrdy",
+  "description": "The Dotta Experiments skill by aimrdy",
   "plugins": [
     {
-      "name": "hi-bit-3d",
+      "name": "dotta-experiments",
       "source": "./",
       "description": "Build 3D objects drawn as crisp pixel art for the browser with Claude: a katana, a pistol that comes apart, an F-35 in flight, or your own. Made with WebGPU and Three.js."
     }

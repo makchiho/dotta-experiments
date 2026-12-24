@@ -1,4 +1,4 @@
-# Hi-Bit 3D
+# dotta-experiments
 
 A Claude Code skill for hi-bit style: real 3D objects drawn as crisp, detailed pixel art. Say what you want, and Claude builds it as a real 3D model, looks at it from every side and fixes what is wrong.
 
@@ -6,15 +6,15 @@ It comes with three finished ones to play with and to start from.
 
 **Katana**: cherry blossoms, light that runs along the steel, three looks (pixel, blocks, cel shaded)
 
-![A pixel art katana turning, petals flying off it](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/katana.webp)
+![A pixel art katana turning, petals flying off it](https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/katana.webp)
 
 **Pistol**: sight, laser, lamp, silencer, five colour themes, and it comes apart into 80 pieces
 
-![A pixel art pistol that comes apart and goes together again](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/pistol.webp)
+![A pixel art pistol that comes apart and goes together again](https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/pistol.webp)
 
 **F-35**: in flight with two wingmen, missiles, flares, enemies, onboard cameras and pilots who talk
 
-![Three pixel art jets in a fight over a coast by night](https://raw.githubusercontent.com/aimrdy/hi-bit-3d/media/f35.webp)
+![Three pixel art jets in a fight over a coast by night](https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/f35.webp)
 
 Drag to turn, scroll to zoom. The pixels stay sharp at every size and in every movement. It runs in the browser with WebGPU and Three.js.
 
@@ -23,16 +23,16 @@ Drag to turn, scroll to zoom. The pixels stay sharp at every size and in every m
 The easy way: give Claude Code (or another agent) this link and say "install this skill".
 
 ```
-https://github.com/aimrdy/hi-bit-3d
+https://github.com/aimrdy/dotta-experiments
 ```
 
-By hand: copy the folder `skills/hi-bit-3d` into `~/.claude/skills/`.
+By hand: copy the folder `skills/dotta-experiments` into `~/.claude/skills/`.
 
 As a plugin, typed into Claude Code:
 
 ```
-/plugin marketplace add aimrdy/hi-bit-3d
-/plugin install hi-bit-3d@hi-bit-3d
+/plugin marketplace add aimrdy/dotta-experiments
+/plugin install dotta-experiments@dotta-experiments
 ```
 
 ## Use
@@ -48,7 +48,7 @@ The first time, Claude sets up a project with all three. The menu in the upper l
 Want to look first, without an agent? Clone this repository, then:
 
 ```
-node skills/hi-bit-3d/scripts/new-project.mjs my-project "My Project"
+node skills/dotta-experiments/scripts/new-project.mjs my-project "My Project"
 cd my-project
 npm install
 npm run dev

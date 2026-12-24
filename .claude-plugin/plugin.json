@@ -1,13 +1,13 @@
 {
-  "name": "hi-bit-3d",
+  "name": "dotta-experiments",
   "description": "Build 3D objects drawn as crisp pixel art for the browser with Claude: a katana, a pistol that comes apart, an F-35 in flight, or your own. Made with WebGPU and Three.js.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": {
     "name": "aimrdy",
     "url": "https://github.com/aimrdy"
   },
-  "homepage": "https://github.com/aimrdy/hi-bit-3d",
-  "repository": "https://github.com/aimrdy/hi-bit-3d",
+  "homepage": "https://github.com/aimrdy/dotta-experiments",
+  "repository": "https://github.com/aimrdy/dotta-experiments",
   "license": "MIT",
   "keywords": [
     "threejs",

@@ -4,7 +4,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, write
 import { homedir } from 'node:os';
 import { join, relative, resolve } from 'node:path';
 import { BASES, SKILL, option, words } from './common.mjs';
-const [folder, given] = words, to = folder && resolve(folder), port = option('port') || '5210', keep = (option('with') || BASES.join()).split(','), name = given || 'Hi-Bit 3D', slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const [folder, given] = words, to = folder && resolve(folder), port = option('port') || '5210', keep = (option('with') || BASES.join()).split(','), name = given || 'Dotta Experiments', slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 if (!to || (existsSync(to) && readdirSync(to).length) || !/^\d+$/.test(port) || keep.some((k) => !BASES.includes(k))) { console.error('usage: node new-project.mjs <new or empty folder> "<Name>" [--with=katana,pistol,f35] [--port=5210]'); process.exit(1); }
 if (/["\\<>&]/.test(name) || !/^[a-z]/.test(slug)) { console.error('The name has to begin with a letter from a to z, without " \\ < > &'); process.exit(1); }
 cpSync(join(SKILL, 'assets/starter'), to, { recursive: true }); mkdirSync(join(to, 'notes'), { recursive: true }); cpSync(join(SKILL, 'assets/notes'), join(to, 'notes'), { recursive: true });
@@ -15,7 +15,7 @@ writeFileSync(join(to, '.gitignore'), 'node_modules/\ndist/\nshots/\nsrc-tauri/t
 // the desktop app looks for dist in the folders above it: from the desktop by this path
 const way = relative(join(homedir(), 'Desktop'), to).replaceAll('\\', '/'), live = way.startsWith('..') || /^[a-z]:/i.test(way) ? 'dist' : `${way}/dist`;
 for (const f of ['package.json', 'index.html', 'vite.config.js', 'src-tauri/tauri.conf.json', 'src-tauri/Cargo.toml', 'src-tauri/Cargo.lock', 'src-tauri/src/main.rs']) {
-  const p = join(to, f); let t = readFileSync(p, 'utf8').replaceAll('LIVE/dist', () => live).replaceAll('app.hibit3d.desktop', `app.${slug.replaceAll('-', '')}.desktop`).replaceAll('hi-bit-3d-project', slug).replaceAll('Hi-Bit 3D', () => name);
+  const p = join(to, f); let t = readFileSync(p, 'utf8').replaceAll('LIVE/dist', () => live).replaceAll('app.dottaexperiments.desktop', `app.${slug.replaceAll('-', '')}.desktop`).replaceAll('dotta-experiments-project', slug).replaceAll('Dotta Experiments', () => name);
   if (f === 'package.json') t = t.replace(/--port \d+/, `--port ${port}`);
   writeFileSync(p, t);
 }

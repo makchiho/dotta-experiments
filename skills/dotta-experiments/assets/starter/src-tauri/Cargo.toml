@@ -1,7 +1,7 @@
 [package]
-name = "hi-bit-3d-project"
+name = "dotta-experiments-project"
 version = "1.0.0"
-description = "Hi-Bit 3D"
+description = "Dotta Experiments"
 edition = "2021"
 
 [build-dependencies]
